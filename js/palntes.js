@@ -257,6 +257,7 @@ async function getPlantes() {
               </li>
           </ul>
                 </div>
+                <div
                   class="bg-slate-800/50 border border-slate-700 rounded-2xl p-6"
                 >
                   <h4 class="font-semibold mb-4 flex items-center">
