@@ -111,7 +111,7 @@ async function displayUpcomingLaunches() {
     let rocket = list[i];
     let { dateStr, timeStr } = formatDateTime(`${rocket.net}`);
 
-    let imgUrl = `./assets/images/launch-placeholder.png`;
+    let imgUrl = `./images/launch-placeholder.png`;
 
     if (await isLinkValid(rocket.image.image_url)) {
       imgUrl = rocket.image.image_url;
